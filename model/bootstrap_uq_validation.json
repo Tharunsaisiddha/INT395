@@ -1,0 +1,193 @@
+{
+  "n_estimators": 500,
+  "jackknife_groups": 20,
+  "seed_range": [
+    1000,
+    1499
+  ],
+  "mean_sigma": 0.020819430637793748,
+  "median_sigma": 0.003565878455591388,
+  "p95_sigma": 0.07634792191232898,
+  "mean_width_normal_95": 0.08113853662908847,
+  "mean_width_percentile_95": 0.08025041431332196,
+  "mean_width_bca_95": 0.07386273045853262,
+  "point_in_ensemble_normal_rate": 1.0,
+  "point_in_ensemble_percentile_rate": 0.9908666666666667,
+  "point_in_ensemble_bca_rate": 0.992,
+  "epistemic_phat_inside_normal_95_rate": 1.0,
+  "epistemic_phat_inside_percentile_95_rate": 0.9908666666666667,
+  "epistemic_phat_inside_bca_95_rate": 0.992,
+  "bca_diagnostics": {
+    "jackknife_basis": "Stratified 20-fold leave-one-fold-out training subsets (N=52,500)",
+    "min_accel": -0.13983159990440786,
+    "max_accel": 0.12909477632479255,
+    "mean_abs_accel": 0.022300774818221823,
+    "median_z0": -0.10547362176886804,
+    "pct_abs_z0_gt_1": 0.17133333333333334
+  },
+  "observed_outcome_calibration_bins": [
+    {
+      "bin": "[0.0, 0.1)",
+      "count": 8595,
+      "mean_point_prob": 0.004070750903338194,
+      "mean_boot_prob": 0.0036540051944178,
+      "observed_event_rate": 0.0016288539848749273
+    },
+    {
+      "bin": "[0.1, 0.3)",
+      "count": 316,
+      "mean_point_prob": 0.1878037005662918,
+      "mean_boot_prob": 0.1682116220493851,
+      "observed_event_rate": 0.0949367088607595
+    },
+    {
+      "bin": "[0.3, 0.5)",
+      "count": 328,
+      "mean_point_prob": 0.41997331380844116,
+      "mean_boot_prob": 0.408424063161907,
+      "observed_event_rate": 0.23780487804878048
+    },
+    {
+      "bin": "[0.5, 0.7)",
+      "count": 2169,
+      "mean_point_prob": 0.6275615096092224,
+      "mean_boot_prob": 0.6140156515818991,
+      "observed_event_rate": 0.35131396957123096
+    },
+    {
+      "bin": "[0.7, 0.9)",
+      "count": 1827,
+      "mean_point_prob": 0.788162112236023,
+      "mean_boot_prob": 0.7729908197090708,
+      "observed_event_rate": 0.5276409414340448
+    },
+    {
+      "bin": "[0.9, 1.0]",
+      "count": 1765,
+      "mean_point_prob": 0.9280657172203064,
+      "mean_boot_prob": 0.9229923319744997,
+      "observed_event_rate": 0.805099150141643
+    }
+  ],
+  "brier_score": 0.10925656018164842,
+  "ece_10bin": 0.09348496017657551,
+  "ci_lower_gate": 0.5,
+  "validation_tier_percentile_gate": {
+    "confirmed_alert": {
+      "count": 2368,
+      "true_positives": 1423,
+      "false_positives": 945,
+      "precision": 0.6009290540540541,
+      "recall_of_all_events": 0.8735420503376304,
+      "false_alarm_rate_contrib": 0.1609606540623403
+    },
+    "precautionary_watch": {
+      "count": 422,
+      "true_positives": 142,
+      "false_positives": 280,
+      "precision": 0.33649289099526064,
+      "recall_of_all_events": 0.08717004297114794,
+      "false_alarm_rate_contrib": 0.04769204564810083
+    }
+  },
+  "tier_validation_normal_gate": {
+    "all_flagged": {
+      "count": 5638,
+      "true_positives": 3111,
+      "false_positives": 2527,
+      "precision": 0.5517914153955303,
+      "recall_of_all_events": 0.951667176506577,
+      "false_alarm_rate_contrib": 0.21541215582644277
+    },
+    "confirmed_alert": {
+      "count": 4953,
+      "true_positives": 2888,
+      "false_positives": 2065,
+      "precision": 0.583080961033717,
+      "recall_of_all_events": 0.883450596512695,
+      "false_alarm_rate_contrib": 0.1760293240132981
+    },
+    "precautionary_watch": {
+      "count": 685,
+      "true_positives": 223,
+      "false_positives": 462,
+      "precision": 0.32554744525547447,
+      "recall_of_all_events": 0.06821657999388192,
+      "false_alarm_rate_contrib": 0.03938283181314466
+    }
+  },
+  "tier_validation_percentile_gate": {
+    "confirmed_alert": {
+      "count": 4695,
+      "true_positives": 2803,
+      "false_positives": 1892,
+      "precision": 0.5970181043663472,
+      "recall_of_all_events": 0.857448761089018,
+      "false_alarm_rate_contrib": 0.1612820731395448
+    },
+    "precautionary_watch": {
+      "count": 943,
+      "true_positives": 308,
+      "false_positives": 635,
+      "precision": 0.3266171792152704,
+      "recall_of_all_events": 0.09421841541755889,
+      "false_alarm_rate_contrib": 0.054130082686897965
+    }
+  },
+  "b100_convergence_reference": {
+    "n_estimators": 100,
+    "mean_sigma": 0.020751710942625262,
+    "mean_width_percentile_95": 0.07756952204550423,
+    "confirmed_alert": {
+      "count": 4724,
+      "true_positives": 2801,
+      "false_positives": 1923,
+      "precision": 0.5929297205757832,
+      "recall_of_all_events": 0.8568369531966963,
+      "false_alarm_rate_contrib": 0.16392464410536187
+    },
+    "precautionary_watch": {
+      "count": 914,
+      "true_positives": 310,
+      "false_positives": 604,
+      "precision": 0.33916849015317285,
+      "recall_of_all_events": 0.0948302233098807,
+      "false_alarm_rate_contrib": 0.051487511721080896
+    }
+  },
+  "scenario_audits": {
+    "mumbai_monsoon": {
+      "point_prob": 0.8239679336547852,
+      "n_estimators": 500,
+      "sigma": 0.06642773065849539,
+      "normal_low": 0.693771973989407,
+      "normal_high": 0.9541638933201633,
+      "percentile_low": 0.5607010528445244,
+      "percentile_high": 0.8204427450895309,
+      "bca_low": 0.8243087232844463,
+      "bca_high": 0.8619955224990844,
+      "bc_low": 0.8243087232844463,
+      "bc_high": 0.8619955224990844,
+      "z0": 2.014090812018139,
+      "accel": -0.013552840477951042,
+      "has_jackknife_bca": true
+    },
+    "delhi_premonsoon": {
+      "point_prob": 0.00011389604333089665,
+      "n_estimators": 500,
+      "sigma": 3.170185112156945e-05,
+      "normal_low": 5.1761556889369804e-05,
+      "normal_high": 0.0001760305297724235,
+      "percentile_low": 9.038716907525668e-05,
+      "percentile_high": 0.00021436381903185974,
+      "bca_low": 7.834195740724681e-05,
+      "bca_high": 0.00014426397060156835,
+      "bc_low": 7.834195740724681e-05,
+      "bc_high": 0.00014426397060156835,
+      "z0": -0.8416212335729142,
+      "accel": -0.022708167554078514,
+      "has_jackknife_bca": true
+    }
+  },
+  "interpretation_note": "Bootstrap intervals measure prediction dispersion across B=500 resampled XGBoost models (model-refit stability of score p_hat(x)), NOT total predictive uncertainty or empirical 95% coverage for binary outcomes Y in {0,1}. Total predictive uncertainty additionally depends on irreducible Bernoulli outcome variance P(1-P) and upward score shift from scale_pos_weight=3.5 (ECE=0.0935). Point-in-ensemble inclusion rates verify ensemble containment of p_hat(x), NOT empirical coverage against observed Y."
+}

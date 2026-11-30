@@ -1,0 +1,65 @@
+{
+  "0": {
+    "id": 0,
+    "name": "No Rain",
+    "range": "0.0 mm",
+    "min_mm": 0.0,
+    "max_mm": 0.09,
+    "description": "Dry conditions with zero or trace below 0.1 mm precipitation.",
+    "color": "#94a3b8"
+  },
+  "1": {
+    "id": 1,
+    "name": "Very Light Rain",
+    "range": "0.1\u20132.4 mm",
+    "min_mm": 0.1,
+    "max_mm": 2.4,
+    "description": "Trace to very light scattered precipitation.",
+    "color": "#38bdf8"
+  },
+  "2": {
+    "id": 2,
+    "name": "Light Rain",
+    "range": "2.5\u201315.5 mm",
+    "min_mm": 2.5,
+    "max_mm": 15.5,
+    "description": "Noticeable persistent drizzle to light showers.",
+    "color": "#2563eb"
+  },
+  "3": {
+    "id": 3,
+    "name": "Moderate Rain",
+    "range": "15.6\u201364.4 mm",
+    "min_mm": 15.6,
+    "max_mm": 64.4999,
+    "description": "Sustained monsoon showers or localized thunderstorms.",
+    "color": "#06b6d4"
+  },
+  "4": {
+    "id": 4,
+    "name": "Heavy Rain",
+    "range": "64.5\u2013115.5 mm",
+    "min_mm": 64.5,
+    "max_mm": 115.5,
+    "description": "Heavy rainfall triggering localized drainage waterlogging.",
+    "color": "#f97316"
+  },
+  "5": {
+    "id": 5,
+    "name": "Very Heavy Rain",
+    "range": "115.6\u2013204.4 mm",
+    "min_mm": 115.6,
+    "max_mm": 204.4,
+    "description": "Intense tropical downpour with high urban flooding risk.",
+    "color": "#ef4444"
+  },
+  "6": {
+    "id": 6,
+    "name": "Extremely Heavy Rain",
+    "range": "> 204.4 mm",
+    "min_mm": 204.4001,
+    "max_mm": 1500.0,
+    "description": "Catastrophic cloudburst or severe cyclonic downpour.",
+    "color": "#991b1b"
+  }
+}

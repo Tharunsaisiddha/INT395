@@ -1,0 +1,188 @@
+{
+  "evaluated_rows": 15000,
+  "method": "Exact XGBoost pred_contribs TreeSHAP + Split Gain Importance",
+  "features_by_gain": [
+    {
+      "feature": "humidity_pct",
+      "xgb_gain_importance": 0.4333980679512024,
+      "mean_abs_shap": 1.4625158309936523
+    },
+    {
+      "feature": "rain_14day_sum",
+      "xgb_gain_importance": 0.35929468274116516,
+      "mean_abs_shap": 2.021857738494873
+    },
+    {
+      "feature": "rain_7day_mean",
+      "xgb_gain_importance": 0.0240230280905962,
+      "mean_abs_shap": 0.17187492549419403
+    },
+    {
+      "feature": "rain_7day_sum",
+      "xgb_gain_importance": 0.02394815906882286,
+      "mean_abs_shap": 0.16102160513401031
+    },
+    {
+      "feature": "month",
+      "xgb_gain_importance": 0.02258724346756935,
+      "mean_abs_shap": 0.6764186024665833
+    },
+    {
+      "feature": "elevation",
+      "xgb_gain_importance": 0.016338752582669258,
+      "mean_abs_shap": 0.10376568883657455
+    },
+    {
+      "feature": "day_of_year",
+      "xgb_gain_importance": 0.012857547029852867,
+      "mean_abs_shap": 0.11150676757097244
+    },
+    {
+      "feature": "month_sin",
+      "xgb_gain_importance": 0.011706558056175709,
+      "mean_abs_shap": 0.1769372671842575
+    },
+    {
+      "feature": "lat",
+      "xgb_gain_importance": 0.010933724232017994,
+      "mean_abs_shap": 0.03567724674940109
+    },
+    {
+      "feature": "rain_lag_1",
+      "xgb_gain_importance": 0.010517353191971779,
+      "mean_abs_shap": 0.023784203454852104
+    },
+    {
+      "feature": "lon",
+      "xgb_gain_importance": 0.010040085762739182,
+      "mean_abs_shap": 0.04283887892961502
+    },
+    {
+      "feature": "rain_3day_sum",
+      "xgb_gain_importance": 0.009932122193276882,
+      "mean_abs_shap": 0.06536602228879929
+    },
+    {
+      "feature": "wind_speed_kmh",
+      "xgb_gain_importance": 0.009929411113262177,
+      "mean_abs_shap": 0.27381232380867004
+    },
+    {
+      "feature": "temp_c",
+      "xgb_gain_importance": 0.009706884622573853,
+      "mean_abs_shap": 0.04457102715969086
+    },
+    {
+      "feature": "cumulative_seasonal_rain",
+      "xgb_gain_importance": 0.009653073735535145,
+      "mean_abs_shap": 0.17086830735206604
+    },
+    {
+      "feature": "rain_lag_2",
+      "xgb_gain_importance": 0.009440009482204914,
+      "mean_abs_shap": 0.023420436307787895
+    },
+    {
+      "feature": "rain_lag_3",
+      "xgb_gain_importance": 0.009036337956786156,
+      "mean_abs_shap": 0.026567600667476654
+    },
+    {
+      "feature": "month_cos",
+      "xgb_gain_importance": 0.006656920071691275,
+      "mean_abs_shap": 0.021598685532808304
+    }
+  ],
+  "features_by_shap": [
+    {
+      "feature": "rain_14day_sum",
+      "xgb_gain_importance": 0.35929468274116516,
+      "mean_abs_shap": 2.021857738494873
+    },
+    {
+      "feature": "humidity_pct",
+      "xgb_gain_importance": 0.4333980679512024,
+      "mean_abs_shap": 1.4625158309936523
+    },
+    {
+      "feature": "month",
+      "xgb_gain_importance": 0.02258724346756935,
+      "mean_abs_shap": 0.6764186024665833
+    },
+    {
+      "feature": "wind_speed_kmh",
+      "xgb_gain_importance": 0.009929411113262177,
+      "mean_abs_shap": 0.27381232380867004
+    },
+    {
+      "feature": "month_sin",
+      "xgb_gain_importance": 0.011706558056175709,
+      "mean_abs_shap": 0.1769372671842575
+    },
+    {
+      "feature": "rain_7day_mean",
+      "xgb_gain_importance": 0.0240230280905962,
+      "mean_abs_shap": 0.17187492549419403
+    },
+    {
+      "feature": "cumulative_seasonal_rain",
+      "xgb_gain_importance": 0.009653073735535145,
+      "mean_abs_shap": 0.17086830735206604
+    },
+    {
+      "feature": "rain_7day_sum",
+      "xgb_gain_importance": 0.02394815906882286,
+      "mean_abs_shap": 0.16102160513401031
+    },
+    {
+      "feature": "day_of_year",
+      "xgb_gain_importance": 0.012857547029852867,
+      "mean_abs_shap": 0.11150676757097244
+    },
+    {
+      "feature": "elevation",
+      "xgb_gain_importance": 0.016338752582669258,
+      "mean_abs_shap": 0.10376568883657455
+    },
+    {
+      "feature": "rain_3day_sum",
+      "xgb_gain_importance": 0.009932122193276882,
+      "mean_abs_shap": 0.06536602228879929
+    },
+    {
+      "feature": "temp_c",
+      "xgb_gain_importance": 0.009706884622573853,
+      "mean_abs_shap": 0.04457102715969086
+    },
+    {
+      "feature": "lon",
+      "xgb_gain_importance": 0.010040085762739182,
+      "mean_abs_shap": 0.04283887892961502
+    },
+    {
+      "feature": "lat",
+      "xgb_gain_importance": 0.010933724232017994,
+      "mean_abs_shap": 0.03567724674940109
+    },
+    {
+      "feature": "rain_lag_3",
+      "xgb_gain_importance": 0.009036337956786156,
+      "mean_abs_shap": 0.026567600667476654
+    },
+    {
+      "feature": "rain_lag_1",
+      "xgb_gain_importance": 0.010517353191971779,
+      "mean_abs_shap": 0.023784203454852104
+    },
+    {
+      "feature": "rain_lag_2",
+      "xgb_gain_importance": 0.009440009482204914,
+      "mean_abs_shap": 0.023420436307787895
+    },
+    {
+      "feature": "month_cos",
+      "xgb_gain_importance": 0.006656920071691275,
+      "mean_abs_shap": 0.021598685532808304
+    }
+  ]
+}

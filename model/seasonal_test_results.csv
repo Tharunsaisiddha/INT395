@@ -1,0 +1,5 @@
+Season,Observations,Positive Events,Positive Rate (%),PR-AUC,Precision,Recall,F2
+Southwest Monsoon (Jun–Sep),6250,3219,51.5,0.7435,0.5519,0.9658,0.8399
+Post-Monsoon (Oct–Nov),1875,49,2.61,0.1932,0.4,0.0408,0.0498
+Pre-Monsoon / Summer (Mar–May),3750,0,0.0,N/A,N/A,N/A,N/A
+Winter (Dec–Feb),3125,1,0.03,0.0102,N/A,0.0,0.0

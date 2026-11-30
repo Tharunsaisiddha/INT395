@@ -1,0 +1,32 @@
+{
+  "rain_lag_1": {
+    "q1": 0.0,
+    "q3": 42.6825,
+    "iqr": 42.6825,
+    "upper_bound": 170.73
+  },
+  "rain_3day_sum": {
+    "q1": 0.0,
+    "q3": 210.5325,
+    "iqr": 210.5325,
+    "upper_bound": 842.13
+  },
+  "rain_7day_sum": {
+    "q1": 0.0,
+    "q3": 538.0625,
+    "iqr": 538.0625,
+    "upper_bound": 2152.25
+  },
+  "rain_14day_sum": {
+    "q1": 0.0,
+    "q3": 1080.8,
+    "iqr": 1080.8,
+    "upper_bound": 4323.2
+  },
+  "cumulative_seasonal_rain": {
+    "q1": 12.3,
+    "q3": 962.0,
+    "iqr": 949.7,
+    "upper_bound": 3811.1000000000004
+  }
+}

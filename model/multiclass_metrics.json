@@ -1,0 +1,186 @@
+{
+  "project_version": "2.0.0-sync",
+  "model_name": "XGBoost Multiclass (Standard Softmax Argmax)",
+  "objective": "multi:softprob",
+  "num_classes": 7,
+  "chronological_split": {
+    "train": "2015\u20132021",
+    "val": "2022",
+    "test": "2023\u20132024 (Common 15,000 Manifest)"
+  },
+  "calibrated_multipliers": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "validation_metrics": {
+    "accuracy": 0.5866666666666667,
+    "heavy_rain_combined_recall": 0.7783916513198281,
+    "macro_f1": 0.30191711628961404,
+    "weighted_f1": 0.6305020334104878
+  },
+  "overall_test_metrics": {
+    "accuracy": 0.5682666666666667,
+    "macro_precision": 0.29966994833556354,
+    "macro_recall": 0.3397430106937082,
+    "macro_f1": 0.3049608747335998,
+    "weighted_f1": 0.6153891397295912,
+    "heavy_rain_projected_roc_auc": 0.9313745267465685,
+    "heavy_rain_projected_pr_auc": 0.7409818590107303,
+    "heavy_rain_combined_recall": 0.757418170694402,
+    "heavy_rain_combined_precision": 0.6276299112801014,
+    "heavy_rain_support": 3269,
+    "trace": 8524,
+    "total": 15000
+  },
+  "per_class_metrics": {
+    "0": {
+      "name": "No Rain",
+      "range": "0.0 mm",
+      "support": 9601,
+      "precision": 0.9589691909012381,
+      "recall": 0.6937818977189876,
+      "f1_score": 0.8051006224693298,
+      "ovr_roc_auc": 0.9159899609148495,
+      "ovr_pr_auc": 0.945037373096745
+    },
+    "1": {
+      "name": "Very Light Rain",
+      "range": "0.1\u20132.4 mm",
+      "support": 232,
+      "precision": 0.028858218318695106,
+      "recall": 0.09913793103448276,
+      "f1_score": 0.04470359572400389,
+      "ovr_roc_auc": 0.5816703520192775,
+      "ovr_pr_auc": 0.020326165755807438
+    },
+    "2": {
+      "name": "Light Rain",
+      "range": "2.5\u201315.5 mm",
+      "support": 636,
+      "precision": 0.10049019607843138,
+      "recall": 0.19339622641509435,
+      "f1_score": 0.13225806451612904,
+      "ovr_roc_auc": 0.6791908798901517,
+      "ovr_pr_auc": 0.0742610749823267
+    },
+    "3": {
+      "name": "Moderate Rain",
+      "range": "15.6\u201364.4 mm",
+      "support": 1262,
+      "precision": 0.2193486590038314,
+      "recall": 0.3629160063391442,
+      "f1_score": 0.2734328358208955,
+      "ovr_roc_auc": 0.8058520284177126,
+      "ovr_pr_auc": 0.20212954158742186
+    },
+    "4": {
+      "name": "Heavy Rain",
+      "range": "64.5\u2013115.5 mm",
+      "support": 945,
+      "precision": 0.17423014586709887,
+      "recall": 0.2275132275132275,
+      "f1_score": 0.19733822854520422,
+      "ovr_roc_auc": 0.8242239953019036,
+      "ovr_pr_auc": 0.17268414103474197
+    },
+    "5": {
+      "name": "Very Heavy Rain",
+      "range": "115.6\u2013204.4 mm",
+      "support": 970,
+      "precision": 0.15182481751824817,
+      "recall": 0.10721649484536082,
+      "f1_score": 0.1256797583081571,
+      "ovr_roc_auc": 0.833393538147269,
+      "ovr_pr_auc": 0.17234930246116134
+    },
+    "6": {
+      "name": "Extremely Heavy Rain",
+      "range": "> 204.4 mm",
+      "support": 1354,
+      "precision": 0.46396841066140176,
+      "recall": 0.6942392909896603,
+      "f1_score": 0.5562130177514792,
+      "ovr_roc_auc": 0.9245398687340218,
+      "ovr_pr_auc": 0.4658026960357236
+    }
+  },
+  "confusion_matrix": [
+    [
+      6661,
+      693,
+      863,
+      704,
+      325,
+      157,
+      198
+    ],
+    [
+      105,
+      23,
+      34,
+      32,
+      24,
+      10,
+      4
+    ],
+    [
+      145,
+      35,
+      123,
+      180,
+      77,
+      49,
+      27
+    ],
+    [
+      32,
+      37,
+      137,
+      458,
+      261,
+      140,
+      197
+    ],
+    [
+      1,
+      7,
+      37,
+      316,
+      215,
+      109,
+      260
+    ],
+    [
+      1,
+      1,
+      22,
+      251,
+      191,
+      104,
+      400
+    ],
+    [
+      1,
+      1,
+      8,
+      147,
+      141,
+      116,
+      940
+    ]
+  ],
+  "class_labels": [
+    "No Rain",
+    "Very Light Rain",
+    "Light Rain",
+    "Moderate Rain",
+    "Heavy Rain",
+    "Very Heavy Rain",
+    "Extremely Heavy Rain"
+  ]
+}

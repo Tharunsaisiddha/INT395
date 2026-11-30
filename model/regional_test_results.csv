@@ -1,0 +1,6 @@
+Region,Observations,Positive Events,PR-AUC,Precision,Recall,F2
+Northern & Himalayan (28–35°N),4200,1108,0.8001,0.6785,0.981,0.9007
+"Indo-Gangetic & East (22–28°N, ≥75°E)",2400,584,0.7762,0.5812,0.9503,0.8432
+"Western Arid Belt (22–28°N, <75°E)",600,58,0.4543,0.4554,0.8793,0.7413
+Central India (15–22°N),4200,814,0.6312,0.4737,0.9509,0.7914
+Southern Peninsular (8–15°N),3600,705,0.6878,0.4824,0.9135,0.775
