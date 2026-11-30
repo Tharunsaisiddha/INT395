@@ -5,6 +5,9 @@ from rainfall-risk-dashboard-revised/model/ and data/.
 """
 
 import json
+import shutil
+import threading
+import urllib.request
 from pathlib import Path
 
 import joblib
@@ -41,7 +44,45 @@ REQUIRED_FILES = {
 }
 
 
+UQ_RELEASE_BASE = "https://github.com/Tharunsaisiddha/INT395/releases/download/v2.0.0-sync"
+UQ_RELEASE_PARTS = 5
+_UQ_LOCK = threading.Lock()
+_UQ_FETCH_FAILED = False
+
+
+def _ensure_uncertainty_quantifier() -> bool:
+    """Ensure uncertainty_quantifier.pkl is present locally, fetching split release parts if missing."""
+    global _UQ_FETCH_FAILED
+    fp = MODEL_DIR / REQUIRED_FILES["uncertainty_quantifier"]
+    if fp.is_file() and fp.stat().st_size > 0:
+        return True
+    if _UQ_FETCH_FAILED:
+        return False
+    with _UQ_LOCK:
+        if fp.is_file() and fp.stat().st_size > 0:
+            return True
+        if _UQ_FETCH_FAILED:
+            return False
+        MODEL_DIR.mkdir(parents=True, exist_ok=True)
+        tmp_fp = fp.with_suffix(".pkl.tmp")
+        try:
+            with open(tmp_fp, "wb") as out_f:
+                for idx in range(UQ_RELEASE_PARTS):
+                    url = f"{UQ_RELEASE_BASE}/uncertainty_quantifier.pkl.part{idx}"
+                    req = urllib.request.Request(url, headers={"User-Agent": "rainfall-risk-dashboard/2.0"})
+                    with urllib.request.urlopen(req, timeout=120) as resp:
+                        shutil.copyfileobj(resp, out_f, length=1024 * 1024)
+            tmp_fp.replace(fp)
+            return True
+        except Exception:
+            _UQ_FETCH_FAILED = True
+            if tmp_fp.exists():
+                tmp_fp.unlink(missing_ok=True)
+            return False
+
+
 def check_artifact_status() -> dict:
+    _ensure_uncertainty_quantifier()
     status = {}
     for key, filename in REQUIRED_FILES.items():
         fp = MODEL_DIR / filename
@@ -164,6 +205,7 @@ def load_multiclass_feature_columns() -> list[str]:
 
 @st.cache_resource(show_spinner="Loading B=500 bootstrap uncertainty ensemble...")
 def load_uncertainty_quantifier():
+    _ensure_uncertainty_quantifier()
     fp = MODEL_DIR / REQUIRED_FILES["uncertainty_quantifier"]
     return joblib.load(fp) if fp.exists() else None
 
