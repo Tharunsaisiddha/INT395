@@ -1,0 +1,69 @@
+{
+  "project_version": "2.0.0-sync",
+  "random_seed": 42,
+  "dataset_nature": "Stratified chronological synthetic-atmospheric & terrain-coupled benchmark (75,000 records across 625 grids x 12 annual anchor DOYs x 10 years)",
+  "forecasting_regime": "Target-day-conditioned benchmark classification pairing post-Day-T rainfall history with synthetically simulated T+1 atmospheric covariates (no archived NWP forecast runs)",
+  "issue_time_definition": "Issued post-closure of Day-T 24-h rainfall accumulation window prior to Day T+1 onset",
+  "temporal_leakage_checks": {
+    "issue_before_target_1d": true,
+    "chronological_disjoint_years": true,
+    "lags_exclude_target_day": true,
+    "seasonal_rain_excludes_target_day": true,
+    "class_binary_64_5mm_aligned": true
+  },
+  "splits": {
+    "train": {
+      "file": "benchmark_train_52500.parquet",
+      "sha256": "644e2868b554e60015ae0ef0cf6587d13d6dc38a8dc96335bdb5f93d8b5eb7c3",
+      "years": "2015-2021",
+      "rows": 52500,
+      "binary_positives": 11224,
+      "prevalence": 0.2137904761904762
+    },
+    "val": {
+      "file": "benchmark_val_7500.parquet",
+      "sha256": "9c0b7d713d6a78b538adb59357e2ff3b316fe8a120f4679bcda527b1da3bf433",
+      "years": "2022",
+      "rows": 7500,
+      "binary_positives": 1629,
+      "prevalence": 0.2172
+    },
+    "test": {
+      "file": "benchmark_test_15000.parquet",
+      "sha256": "01361efa97a62508be3138f7473ca504cd076b5e2a5238e999f09f25a61e882d",
+      "years": "2023-2024",
+      "rows": 15000,
+      "binary_positives": 3269,
+      "prevalence": 0.21793333333333334,
+      "class_counts": {
+        "0": 9601,
+        "1": 232,
+        "2": 636,
+        "3": 1262,
+        "4": 945,
+        "5": 970,
+        "6": 1354
+      }
+    }
+  },
+  "feature_columns_18": [
+    "lat",
+    "lon",
+    "elevation",
+    "rain_lag_1",
+    "rain_lag_2",
+    "rain_lag_3",
+    "rain_3day_sum",
+    "rain_7day_sum",
+    "rain_14day_sum",
+    "rain_7day_mean",
+    "cumulative_seasonal_rain",
+    "month",
+    "day_of_year",
+    "month_sin",
+    "month_cos",
+    "temp_c",
+    "humidity_pct",
+    "wind_speed_kmh"
+  ]
+}
